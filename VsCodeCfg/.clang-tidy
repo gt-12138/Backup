@@ -1,0 +1,14 @@
+---
+# clang-tidy 配置：只保留常见缺陷和静态分析检查。
+
+Checks: >
+  bugprone-*,
+  clang-analyzer-*,
+  -clang-analyzer-optin.cplusplus.VirtualCall,
+  -bugprone-easily-swappable-parameters,
+  -bugprone-unchecked-optional-access
+
+WarningsAsErrors: ''
+FormatStyle: file
+
+...

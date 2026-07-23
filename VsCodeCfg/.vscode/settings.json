@@ -1,0 +1,20 @@
+{
+    // Use the Python interpreter managed by the system environment.
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+
+    // Enable clang-tidy diagnostics according to src/.clang-tidy.
+    "C_Cpp.codeAnalysis.clangTidy.enabled": false,
+
+    // Format C++ source and header files on save using src/.clang-format.
+    "[cpp]": {
+        "editor.defaultFormatter": "xaver.clang-format",
+        "editor.formatOnSave": true
+    },
+    // 不在 VSCode 内启用 ruff 静态检查；通过命令行 ruff check . 执行。
+    "ruff.lint.enable": false,
+    // 保存时自动使用 ruff 格式化 Python 文件。
+    "[python]": {
+        "editor.defaultFormatter": "charliermarsh.ruff",
+        "editor.formatOnSave": true
+    }
+}
